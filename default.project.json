@@ -1,0 +1,15 @@
+{
+  "name": "LakelandHills",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": { "$path": "src/ServerScriptService" },
+    "ServerStorage": { "$path": "src/ServerStorage" },
+    "ReplicatedFirst": { "$path": "src/ReplicatedFirst" },
+    "StarterPlayer": {
+      "StarterPlayerScripts": { "$path": "src/StarterPlayer/StarterPlayerScripts" }
+    },
+    "Workspace": {
+      "$properties": { "Gravity": 196.2 }
+    }
+  }
+}
